@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Sarvar 👋
 
-<!--
-**sarvar-backend/sarvar-backend** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Python Backend Developer
 
-Here are some ideas to get you started:
+I build backend systems, Telegram bots, automation tools, and database-driven business applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- Python
+- aiogram
+- PostgreSQL
+- SQL
+- REST API Integration
+- Git & GitHub
+- Excel Automation
+- QR / ID Tracking
+- Business Process Automation
+
+### What I Work On
+
+- Telegram bot development
+- Backend development
+- PostgreSQL database systems
+- API integrations
+- Business workflow automation
+- Reporting and Excel automation
+- Debugging and improving existing Python projects
+
+### Featured Project
+
+**Business Automation System**
+
+A Python and PostgreSQL-based system designed to automate order management, role-based access, QR/ID tracking, reporting, backups, and operational workflows.
+
+### Currently
+
+- Building production-oriented Python backend projects
+- Improving database architecture and automation systems
+- Open to freelance backend and automation projects
